@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#f2ead7">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Vínland">
+<title>Vínland: The Cutting</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="map"></canvas>
+
+<div id="top">
+  <button id="who"><span class="chip"></span><span class="nm">Vínland</span></button>
+  <div id="date">May 1000</div>
+  <div id="stats"></div>
+  <button id="inboxBtn">Events</button>
+</div>
+
+<div id="modeTag" class="hidden"></div>
+<div id="orders" class="hidden"></div>
+<div id="tut" class="hidden"></div>
+
+<div id="dock">
+  <button class="dbtn" data-p="realm"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V10l7-5 7 5v10M9 20v-6h6v6"/></svg><span>Realm</span></button>
+  <button class="dbtn" data-p="diplo"><svg viewBox="0 0 24 24"><path d="M4 12c3-4 6-4 8-2s5 2 8-2M4 16c3-4 6-4 8-2s5 2 8-2"/></svg><span>Peoples</span></button>
+  <button class="dbtn" data-p="colonies"><svg viewBox="0 0 24 24"><path d="M4 17h16l-2 3H6zM12 4v12M12 4l6 9h-6"/></svg><span>Colonies</span></button>
+  <button class="dbtn" data-p="modes"><svg viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg><span>Map</span></button>
+  <button class="dbtn" data-p="ledger"><svg viewBox="0 0 24 24"><path d="M6 3h11l2 2v16H6zM9 8h7M9 12h7M9 16h5"/></svg><span>Saga</span></button>
+  <button class="dbtn" data-p="menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+</div>
+
+<div id="time">
+  <button id="speedBtn"><span id="spd">2</span><small>speed</small></button>
+  <button id="playBtn" aria-label="Play or pause"><svg viewBox="0 0 24 24" id="playIcon"><path d="M7 4l13 8-13 8z"/></svg></button>
+</div>
+
+<div id="sheet" class="hidden">
+  <header><h2 id="sheetTitle"></h2><button class="x" id="sheetClose" aria-label="Close">×</button></header>
+  <div class="tabs" id="sheetTabs"></div>
+  <div class="body" id="sheetBody"></div>
+</div>
+
+<div id="modal" class="hidden"></div>
+<div id="toast"></div>
+<div id="legacy" class="hidden"></div>
+<div id="busy" class="hidden">…</div>
+
+<div id="title">
+  <div class="tframe">
+    <div class="kicker">The Vínland Timeline · a game of drift · v5</div>
+    <div class="plate">c. 1000 – 1550</div>
+    <h1>Vínland: The Cutting</h1>
+    <div class="tag">Slitið — the Severance is coming. Your children will drift away from you.</div>
+    <hr>
+    <div class="scen" id="scen">
+      <div style="grid-column:1/-1;text-align:center;font-style:italic">Loading the atlas…</div>
+    </div>
+    <div class="offline" id="offline"></div>
+  </div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
